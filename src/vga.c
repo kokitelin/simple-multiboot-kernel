@@ -41,6 +41,7 @@ void VGA_PrintChar(char c)
 	if (c == '\n') 
 	{
 		VGA_Newline();
+		VGA_UpdateCursor();
 		return;
 	}
 	vga_mem[(vga_row * 80 + vga_col) * 2] = c;
